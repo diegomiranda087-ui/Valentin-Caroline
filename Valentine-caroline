@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my Valentine?</title>
+    <style>
+        body {
+            background-color: #FFB6C1;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            color: #FF69B4;
+            font-family: cursive;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        button {
+            font-size: 24px;
+            width: 200px;
+            height: 80px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s ease, font-size 0.5s ease, width 0.5s ease, height 0.5s ease;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #yes {
+            background-color: #4CAF50;
+        }
+        #no {
+            background-color: #f44336;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+        #success {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #FF1493;
+            color: white;
+            font-size: 2em;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        #success p {
+            margin: 0 0 20px 0;
+            font-size: 1.5em;
+        }
+        #success a {
+            color: white;
+            text-decoration: underline;
+            font-size: 1.2em;
+        }
+        footer {
+            position: absolute;
+            bottom: 10px;
+            font-size: 0.8em;
+            color: #333;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            button {
+                font-size: 20px;
+                width: 150px;
+                height: 60px;
+            }
+            #success {
+                font-size: 1.5em;
+            }
+            #success p {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Will you be my Valentine?</h1>
+    <div class="buttons">
+        <button id="yes">YES</button>
+        <button id="no">NO</button>
+    </div>
+    <div id="success">
+        <p>I love you, go to hear Catorce de febrero by Eslabon armado</p>
+        <a href="https://www.youtube.com/watch?v=Xj7s2gaYVPs" target="_blank">Listen on YouTube</a>
+    </div>
+    <footer>From: Diego Miranda to Carolina de Miranda</footer>
+    <script>
+        let noCount = 0;
+        const yesButton = document.getElementById('yes');
+        const noButton = document.getElementById('no
